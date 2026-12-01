@@ -14,11 +14,13 @@
 <body>
     <div>
         <div class="container mx-auto max-w-6xl px-10 py-8">
-            <div class="bg-hylands-light-grey flex px-5 justify-between items-center">
+            <div class="bg-hylands-light-grey flex px-5 pb-5 md:pb-0 justify-between items-center flex-wrap">
                 <form action="/search" method="GET" class="flex grow items-center">
                     <i class="bi bi-search mr-3 text-gray-500"></i>
                     <input class="p-5 w-10/12" type="search" name="search" placeholder="Search for events">
-                    <button class="bg-hylands-green text-white p-3 mr-3 rounded-lg" type="submit">
+                    <button
+                        class="bg-hylands-green text-white p-3 mr-3 rounded-sm whitespace-nowrap cursor-pointer hover:bg-hylands-background-grey transition-all ease-in-out"
+                        type="submit">
                         Find events
                     </button>
                 </form>
@@ -26,7 +28,7 @@
                     <button class="mr-3">
                         <i class="bi bi-sliders2"></i> Hide filters
                     </button>
-                    <span class="border-l-[1px] border-gray-300 py-4"></span>
+                    <span class="border-l-[1px] border-gray-300 py-1"></span>
                     <a class="ml-3 mr-3 underline py-5 border-b-2" href="/">List</a>
                     <a href="/">Month</a>
                 </span>
