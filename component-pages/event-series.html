@@ -13,6 +13,8 @@
 
 <body>
     <div class="container mx-auto max-w-6xl px-10">
+        <h1 class="text-5xl text-center mt-10">Event series title</h1>
+        <span class="w-1/4 border-b-2 block mx-auto my-8"></span>
         <div class="py-8">
             <div class="bg-hylands-light-grey flex px-5 pb-5 md:pb-0 justify-between items-center flex-wrap">
                 <form action="/search" method="GET" class="flex grow items-center">
@@ -24,11 +26,6 @@
                         Find events
                     </button>
                 </form>
-                <span>
-                    <button class="mr-3">
-                        <i class="bi bi-sliders2"></i> Hide filters
-                    </button>
-                </span>
             </div>
         </div>
         <div class="py-8 mb-16">
@@ -45,111 +42,72 @@
             <a class="text-sm rounded-sm py-1 px-2 border-[1px] border-gray-500 underline mr-5 hover:bg-hylands-light-grey transition-all ease-in-out"
                 href="/">Today</a>
             <a class="text-hylands-green text-2xl" href="/">
-                <h2>Now - Sat 5 December <i class="text-lg text-black bi bi-chevron-down"></i></h2>
+                <h2>Upcoming <i class="text-lg text-black bi bi-chevron-down"></i></h2>
             </a>
         </div>
         <div class="py-8 flex items-center">
             <h3 class="text-hylands-green text-xl mr-3">November 2026</h3>
             <div class="h-px flex-1 bg-gray-300"></div>
         </div>
-        <div class="pb-12 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
+        <div class="pb-6 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
             <div class="md:col-span-1 row-span-2 order-1 flex flex-col items-center"><span
                     class="text-sm">Mon</span><span class="font-bold text-xl">30</span></div>
-            <div class="col-span-1 md:col-span-4 order-4 md:order-2">
-                <p class="mb-3">Fri 27th November 2026 @ 4:30 pm - Sat 2nd January 2027 @ 11:00 pm</p>
-                <a class="block text-hylands-green text-2xl hover:text-hylands-text-grey underline mb-3"
-                    href="/">Enlightened 2026</a>
-                <a class="block text-sm underline hover:text-hylands-green mb-3" href="/">Hylands Park</a>
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita maxime nesciunt quidem corporis
-                    eos aut temporibus officia nobis, inventore voluptas distinctio magni dolores perspiciatis harum
-                    blanditiis architecto necessitatibus quaerat volupta...</p>
+            <div class="col-span-1 md:col-span-6 order-4 md:order-2 flex flex-wrap py-3">
+                <p class="mr-5">9:00am - 5:00pm</p>
+                <a class="text-hylands-green underline hover:no-underline" href="/">Link to event</a>
             </div>
-            <img class="col-span-1 md:col-span-2 order-2 md:order-3" src="/img/placeholder.png" alt="">
 
         </div>
-        <div class="pb-12 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
+        <div class="pb-6 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
             <div class="md:col-span-1 row-span-2 order-1 flex flex-col items-center"><span
                     class="text-sm">Mon</span><span class="font-bold text-xl">30</span></div>
-            <div class="col-span-1 md:col-span-4 order-4 md:order-2">
-                <p class="mb-3">Fri 27th November 2026 @ 4:30 pm - Sat 2nd January 2027 @ 11:00 pm</p>
-                <a class="block text-hylands-green text-2xl hover:text-hylands-text-grey underline mb-3"
-                    href="/">Enlightened
-                    2026</a>
-                <a class="block text-sm underline hover:text-hylands-green mb-3" href="/">Hylands Park</a>
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita maxime nesciunt quidem corporis
-                    eos aut temporibus officia nobis, inventore voluptas distinctio magni dolores perspiciatis harum
-                    blanditiis architecto necessitatibus quaerat volupta...</p>
+            <div class="col-span-1 md:col-span-6 order-4 md:order-2 flex flex-wrap py-3">
+                <p class="mr-5">9:00am - 5:00pm</p>
+                <a class="text-hylands-green underline hover:no-underline" href="/">Link to event</a>
             </div>
-            <img class="col-span-1 md:col-span-2 order-2 md:order-3" src="/img/placeholder.png" alt="">
 
         </div>
-        <div class="pb-12 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
+        <div class="pb-6 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
             <div class="md:col-span-1 row-span-2 order-1 flex flex-col items-center"><span
                     class="text-sm">Mon</span><span class="font-bold text-xl">30</span></div>
-            <div class="col-span-1 md:col-span-4 order-4 md:order-2">
-                <p class="mb-3">Fri 27th November 2026 @ 4:30 pm - Sat 2nd January 2027 @ 11:00 pm</p>
-                <a class="block text-hylands-green text-2xl hover:text-hylands-text-grey underline mb-3"
-                    href="/">Enlightened
-                    2026</a>
-                <a class="block text-sm underline hover:text-hylands-green mb-3" href="/">Hylands Park</a>
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita maxime nesciunt quidem corporis
-                    eos aut temporibus officia nobis, inventore voluptas distinctio magni dolores perspiciatis harum
-                    blanditiis architecto necessitatibus quaerat volupta...</p>
+            <div class="col-span-1 md:col-span-6 order-4 md:order-2 flex flex-wrap py-3">
+                <p class="mr-5">9:00am - 5:00pm</p>
+                <a class="text-hylands-green underline hover:no-underline" href="/">Link to event</a>
             </div>
-            <img class="col-span-1 md:col-span-2 order-2 md:order-3" src="/img/placeholder.png" alt="">
 
         </div>
         <div class="py-8 flex items-center">
             <h3 class="text-hylands-green text-xl mr-3">December 2026</h3>
             <div class="h-px flex-1 bg-gray-300"></div>
         </div>
-        <div class="pb-12 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
+        <div class="pb-6 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
             <div class="md:col-span-1 row-span-2 order-1 flex flex-col items-center"><span
                     class="text-sm">Mon</span><span class="font-bold text-xl">30</span></div>
-            <div class="col-span-1 md:col-span-4 order-4 md:order-2">
-                <p class="mb-3">Fri 27th November 2026 @ 4:30 pm - Sat 2nd January 2027 @ 11:00 pm</p>
-                <a class="block text-hylands-green text-2xl hover:text-hylands-text-grey underline mb-3"
-                    href="/">Enlightened
-                    2026</a>
-                <a class="block text-sm underline hover:text-hylands-green mb-3" href="/">Hylands Park</a>
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita maxime nesciunt quidem corporis
-                    eos aut temporibus officia nobis, inventore voluptas distinctio magni dolores perspiciatis harum
-                    blanditiis architecto necessitatibus quaerat volupta...</p>
+            <div class="col-span-1 md:col-span-6 order-4 md:order-2 flex flex-wrap py-3">
+                <p class="mr-5">9:00am - 5:00pm</p>
+                <a class="text-hylands-green underline hover:no-underline" href="/">Link to event</a>
             </div>
-            <img class="col-span-1 md:col-span-2 order-2 md:order-3" src="/img/placeholder.png" alt="">
 
         </div>
-        <div class="pb-12 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
+        <div class="pb-6 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
             <div class="md:col-span-1 row-span-2 order-1 flex flex-col items-center"><span
                     class="text-sm">Mon</span><span class="font-bold text-xl">30</span></div>
-            <div class="col-span-1 md:col-span-4 order-4 md:order-2">
-                <p class="mb-3">Fri 27th November 2026 @ 4:30 pm - Sat 2nd January 2027 @ 11:00 pm</p>
-                <a class="block text-hylands-green text-2xl hover:text-hylands-text-grey underline mb-3"
-                    href="/">Enlightened
-                    2026</a>
-                <a class="block text-sm underline hover:text-hylands-green mb-3" href="/">Hylands Park</a>
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita maxime nesciunt quidem corporis
-                    eos aut temporibus officia nobis, inventore voluptas distinctio magni dolores perspiciatis harum
-                    blanditiis architecto necessitatibus quaerat volupta...</p>
+            <div class="col-span-1 md:col-span-6 order-4 md:order-2 flex flex-wrap py-3">
+                <p class="mr-5">9:00am - 5:00pm</p>
+                <a class="text-hylands-green underline hover:no-underline" href="/">Link to event</a>
             </div>
-            <img class="col-span-1 md:col-span-2 order-2 md:order-3" src="/img/placeholder.png" alt="">
 
         </div>
-        <div class="pb-12 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
+        <div class="pb-6 grid grid-cols-[40px_1fr] md:grid-cols-7 gap-5">
             <div class="md:col-span-1 row-span-2 order-1 flex flex-col items-center"><span
                     class="text-sm">Mon</span><span class="font-bold text-xl">30</span></div>
-            <div class="col-span-1 md:col-span-4 order-4 md:order-2">
-                <p class="mb-3">Fri 27th November 2026 @ 4:30 pm - Sat 2nd January 2027 @ 11:00 pm</p>
-                <a class="block text-hylands-green text-2xl hover:text-hylands-text-grey underline mb-3"
-                    href="/">Enlightened
-                    2026</a>
-                <a class="block text-sm underline hover:text-hylands-green mb-3" href="/">Hylands Park</a>
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita maxime nesciunt quidem corporis
-                    eos aut temporibus officia nobis, inventore voluptas distinctio magni dolores perspiciatis harum
-                    blanditiis architecto necessitatibus quaerat volupta...</p>
+            <div class="col-span-1 md:col-span-6 order-4 md:order-2 flex flex-wrap py-3">
+                <p class="mr-5">9:00am - 5:00pm</p>
+                <a class="text-hylands-green underline hover:no-underline" href="/">Link to event</a>
             </div>
-            <img class="col-span-1 md:col-span-2 order-2 md:order-3" src="/img/placeholder.png" alt="">
+
         </div>
+
         <div class="py-8">
             <div class="h-px flex-1 bg-gray-300 mb-3"></div>
             <div class="flex justify-between">
