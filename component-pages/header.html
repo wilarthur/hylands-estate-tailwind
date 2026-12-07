@@ -5,61 +5,172 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/dist/output.css">
-    <title>Header</title>
     <link rel="stylesheet" href="https://use.typekit.net/dsf5ttx.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-
+    <title>Header</title>
 </head>
 
 <body>
-    <header class="bg-white h-32">
-        <div class="h-full container max-w-6xl mx-auto px-10 py-8 flex justify-between items-center">
-            <a class="h-full" href="/"><img class="h-full object-contain" src="/img/hylands-web-logo.png" alt=""></a>
+    <header class="bg-white h-32 relative">
+        <div class="h-full container max-w-6xl mx-auto px-10 py-8 flex justify-between items-center relative">
+            <a class="h-full" href="/">
+                <img class="h-full object-contain" src="/img/hylands-web-logo.png" alt="Hylands Estate">
+            </a>
             <nav>
-                <ul class="text-lg hidden lg:flex">
-                    <li class="pl-5"><a
-                            class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300"
-                            href="/">Explore</a></li>
-                    <li class="pl-5"><a
-                            class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300"
-                            href="/">What's On</a></li>
-                    <li class="pl-5"><a
-                            class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300"
-                            href="/">Hire</a></li>
-                    <li class="pl-5"><a
-                            class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300"
-                            href="/">About</a></li>
-                    <li class="pl-5"><a
-                            class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300"
-                            href="/"><i class="bi bi-search"></i></a>
+                <ul class="text-lg hidden lg:flex items-center">
+                    <li class="pl-5">
+                        <a class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300"
+                            href="/">Explore</a>
+                    </li>
+                    <li class="pl-5">
+                        <a class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300"
+                            href="/">What's On</a>
+                    </li>
+                    <li class="pl-5">
+                        <a class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300"
+                            href="/">Hire</a>
+                    </li>
+                    <li class="pl-5">
+                        <a class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300"
+                            href="/">About</a>
+                    </li>
+                    <li class="pl-5">
+                        <button id="search-toggle-desktop" type="button" aria-expanded="false"
+                            aria-controls="site-search" aria-label="Open search"
+                            class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300">
+                            <i id="search-icon-desktop" class="bi bi-search"></i>
+                        </button>
                     </li>
                 </ul>
-                <ul class="text-lg flex lg:hidden z-50">
-                    <li class="pl-5"><a
-                            class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300"
-                            href="/"><i class="bi bi-search"></i></a>
+                <ul class="text-lg flex lg:hidden relative z-50 items-center">
+                    <li class="pl-5">
+                        <button id="search-toggle-mobile" type="button" aria-expanded="false"
+                            aria-controls="site-search" aria-label="Open search"
+                            class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300">
+                            <i id="search-icon-mobile" class="bi bi-search"></i>
+                        </button>
                     </li>
-                    <li class="pl-5"><a
-                            class="text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300 text-2xl"
-                            href="/"><i class="bi bi-list"></i></a>
+                    <li class="pl-5">
+                        <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu"
+                            aria-label="Toggle navigation menu"
+                            class="relative z-[60] text-hylands-text-grey hover:text-hylands-green transition-all ease-in-out duration-300 text-2xl">
+
+                            <i id="menu-icon" class="bi bi-list"></i>
+                        </button>
                     </li>
                 </ul>
-                <div class="bg-white-500 absolute flex flex-col right-0 top-0 pt-32 z-10 w-[350px] text-sm">
+                <!-- Mobile menu -->
+                <div id="mobile-menu"
+                    class="bg-white absolute flex flex-col right-0 top-0 pt-32 z-10 w-[350px] max-w-full text-sm lg:hidden translate-x-full transition-transform duration-500 ease-in-out">
                     <a class="px-5 py-3 hover:bg-hylands-background-hover hover:text-hylands-green w-full text-lg border-b-[1px] border-[#e1e1e1]"
-                        href="">Explore</a>
+                        href="">
+                        Explore
+                    </a>
                     <a class="p-3 px-8 hover:bg-hylands-background-hover hover:text-hylands-green w-full border-b-[1px] border-[#e1e1e1]"
-                        href="">-
-                        Sublink text</a>
+                        href="">
+                        - Sublink text
+                    </a>
                     <a class="p-3 px-8 hover:bg-hylands-background-hover hover:text-hylands-green w-full border-b-[1px] border-[#e1e1e1]"
-                        href="">-
-                        Sublink text</a>
+                        href="">
+                        - Sublink text
+                    </a>
                     <a class="p-3 px-8 hover:bg-hylands-background-hover hover:text-hylands-green w-full border-b-[1px] border-[#e1e1e1]"
-                        href="">-
-                        Sublink text</a>
+                        href="">
+                        - Sublink text
+                    </a>
                 </div>
             </nav>
+            <!-- Toggleable search box -->
+            <div id="site-search"
+                class="hidden absolute top-full right-10 z-40 w-[350px] max-w-full bg-white shadow-lg border border-[#e1e1e1] p-3">
+                <form action="/search" method="GET" class="flex w-full">
+                    <input type="search" id="search-input" name="q" placeholder="Search Hylands Estate..."
+                        aria-label="Search Hylands Estate" required
+                        class="flex-1 min-w-0 border border-[#e1e1e1] px-3 py-2 text-sm outline-none focus:border-hylands-green">
+                    <button type="submit" aria-label="Submit search"
+                        class="bg-hylands-green text-white px-4 py-2 hover:opacity-80 transition-all duration-300">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </form>
+            </div>
         </div>
     </header>
-</body>
+    <!-- Navigation and search functionality -->
+    <script>
 
+        // Mobile menu elements
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+
+        // Mobile menu functionality
+        menuToggle.addEventListener('click', () => {
+            const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+            // Slide menu in and out
+            mobileMenu.classList.toggle('translate-x-full');
+            mobileMenu.classList.toggle('translate-x-0');
+            // Change hamburger icon to close icon
+            menuIcon.classList.toggle('bi-list');
+            menuIcon.classList.toggle('bi-x-lg');
+            // Update accessibility state
+            menuToggle.setAttribute('aria-expanded', !isOpen);
+        });
+
+
+        // Search elements
+        const searchBox = document.getElementById('site-search');
+        const searchInput = document.getElementById('search-input');
+        const searchButtons = [
+            {
+                button: document.getElementById('search-toggle-desktop'),
+                icon: document.getElementById('search-icon-desktop')
+            },
+            {
+                button: document.getElementById('search-toggle-mobile'),
+                icon: document.getElementById('search-icon-mobile')
+            }
+        ];
+
+
+        // Update both desktop and mobile search icons
+        function updateSearchIcons(isOpen) {
+            searchButtons.forEach(({ button, icon }) => {
+                button.setAttribute('aria-expanded', isOpen);
+                button.setAttribute(
+                    'aria-label',
+                    isOpen ? 'Close search' : 'Open search'
+                );
+                icon.classList.toggle('bi-search', !isOpen);
+                icon.classList.toggle('bi-x-lg', isOpen);
+            });
+        }
+
+        // Open and close search box
+        function toggleSearch() {
+            const isOpen = !searchBox.classList.contains('hidden');
+            searchBox.classList.toggle('hidden', isOpen);
+            updateSearchIcons(!isOpen);
+            // Focus input when search box opens
+            if (!isOpen) {
+                searchInput.focus();
+            }
+        }
+        // Attach functionality to both search buttons
+        searchButtons.forEach(({ button }) => {
+
+            button.addEventListener('click', toggleSearch);
+
+        });
+        // Close search box when Escape is pressed
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !searchBox.classList.contains('hidden')) {
+
+                searchBox.classList.add('hidden');
+
+                updateSearchIcons(false);
+            }
+        });
+    </script>
+</body>
 </html>
